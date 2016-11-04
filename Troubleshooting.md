@@ -1,0 +1,3 @@
+### ftc_app won't connect to our driver station! Help!
+* Check the version numbers of the apps on both devices. If they don't match, you **need** to update your copy of ftc_app from the "master branch"
+* Turn the robot power module completely off, unplug your battery and flip the power switch on and off for 10 seconds, then plug the battery back in and turn the robot back on. Make sure to have the driver station app off during this procedure.
